@@ -1,0 +1,35 @@
+event_id,state,scheme_id,event_type,date,date_precision,amount_cr,beneficiaries,months_of_benefit,detail,source_id,verification_status
+EV01,Maharashtra,SCH12,launch,2024-06-01,month,,,,Ladki Bahin launched ahead of Nov 2024 Assembly election.,S07,secondary
+EV02,Maharashtra,SCH12,first_payment_consolidated,2024-08-01,month,,,2,First two instalments released together.,S07,secondary
+EV03,Maharashtra,SCH12,polling,2024-11-01,month,,,,Assembly polling Nov 2024; exact phase date to add from ECI.,S07,needs primary
+EV04,Maharashtra,SCH12,verification_start,2025-09-01,month,,,,Statewide verification/eKYC began ~10 months after polling.,S07,secondary
+EV05,Maharashtra,SCH12,beneficiary_deletions_reported,2026-07-13,day,14000,9200000,,"Over 92 lakh removed (~38% of peak 2.43 cr); ~62 lakh for incomplete eKYC; removed beneficiaries had received ~Rs 14,000 cr.",S07,secondary
+EV06,Maharashtra,SCH12,allocation_cut,2026-04-01,fiscal year,-9500,,,"Allocation cut Rs 36,000 cr (2025-26) to Rs 26,500 cr (2026-27); promised Rs 2,100/month not implemented.",S07,secondary
+EV07,Bihar,SCH02,cabinet_approval,2025-08-29,day,,,,Cabinet approved MMRY.,S10,secondary
+EV08,Bihar,SCH02,first_payment,2025-09-26,day,7500,7500000,,"Rs 10,000 each to 75 lakh women at launch.",S11,secondary
+EV09,Bihar,SCH02,payment_tranche,2025-10-03,day,2500,2500000,,"Rs 10,000 each to 25 lakh more; cumulative 1 crore.",S11,secondary
+EV10,Bihar,SCH02,model_code_start,2025-10-06,day,,,,ECI announced schedule; MCC in force. DBT tranches also reported on 6 and 17 Oct.,S11,secondary
+EV11,Bihar,SCH02,polling_first_phase,2025-11-06,day,,,,First-phase polling.,S11,secondary
+EV12,Assam,SCH01,consolidated_advance_payment,2026-03-10,day,3600,4000000,4,"Rs 9,000 each = Jan-Apr instalments (4 x Rs 1,250, incl. April in advance) + Rs 4,000 Bihu bonus.",S12,secondary
+EV13,Assam,SCH01,model_code_start,2026-03-15,day,,,,Election schedule announced five days after consolidated payment.,S16,secondary
+EV14,Assam,SCH01,polling,2026-04-09,day,,,,Single-phase polling.,S12,secondary
+EV15,Tamil Nadu,SCH15,consolidated_advance_payment,2026-02-13,day,6550,13100000,3,"Rs 5,000 each = Feb + Mar/Apr advance + Rs 2,000 summer assistance, explicitly to pre-empt MCC interruption.",S13,secondary
+EV16,Punjab,SCH14,budget_announcement,2026-03-08,day,9300,,,"Announced in 2026-27 budget; Rs 9,300 cr earmarked. 2022 manifesto promise.",S08;S17,secondary
+EV17,Punjab,SCH14,registration_open,2026-04-13,day,,,,Enrolment opened (Baisakhi).,S17,secondary
+EV18,Punjab,SCH14,first_payment_consolidated,2026-07-01,day,1400,3600000,3,"Three months paid together: Rs 3,000 general / Rs 4,500 SC to ~36 lakh women.",S09,secondary
+EV19,Uttar Pradesh,SCH16,announcement,2026-12-11,day,,30000000,,CM-Kamal announced in Legislative Council; 3 crore women target.,S14,secondary
+EV20,Uttar Pradesh,SCH16,portal_launch_registration,2026-12-14,day,,,,Portal launched; applications via panchayats/CSCs/ULBs.,S15,secondary
+EV21,Uttar Pradesh,SCH16,first_payment_target,2026-12-25,target,30000,30000000,,"Government aims first Rs 10,000 before 25 Dec 2026. If 3 crore paid, tranche = Rs 30,000 cr. TRACK: actual date/count/amount.",S14,target - unverified
+EV22,West Bengal,SCH17,scheme_replacement,2026-06-01,month,36000,,,"Annapurna (Rs 3,000) replaced Lakshmir Bhandar after change of government.",S17;S18,secondary
+EV23,Jharkhand,SCH08,amount_increase,2024-10-01,month,,,,"Maiya Samman raised Rs 1,000 to Rs 2,500 ahead of Nov 2024 polling.",S17,secondary
+EV24,Madhya Pradesh,SCH11,amount_increase,2025-11-01,month,,,,"Ladli Behna raised to Rs 1,500.",S17,secondary
+EV25,Karnataka,SCH09,reverification_reported,2026-07-01,month,,,,Door-to-door/re-application checks reported (secondary directory).,S18,needs primary
+EV26,Uttar Pradesh,SCH16,government_order,2026-12-13,day,,,,"GO issued for CM-Kamal two days after announcement, before portal launch; cabinet post-facto approval 17 Dec.",S29,secondary
+EV27,Uttar Pradesh,SCH16,supplementary_budget_provision,2026-12-17,day,60325,30000000,,"Second supplementary Rs 80,446.96 cr (largest ever); CM-Kamal Rs 60,000 cr implementation + Rs 325 cr admin = ~75% of it. Full two-instalment liability at 3 crore coverage provided inside FY2026-27, before polling. No identified offset; financed per govt by revenue targets + curtailing unproductive spending.",S29,secondary
+EV28,Uttar Pradesh,SCH16,registration_milestone,2026-12-19,day,,14300000,,"Registrations cross 1.43 crore by 19 Dec night (1.13 crore at 1:20 pm, department figure; 1.08 crore applications in one day). Approval counts conflict across reports - do not merge.",S31,secondary
+EV29,Uttar Pradesh,SCH16,legal_challenge,2026-12-18,day,,,,PIL in Allahabad HC seeks quashing of 13 Dec GO and stay on DBT; no stay reported by 20 Dec; hearing expected week of 22 Dec.,S29,secondary
+EV30,Uttar Pradesh,SCH16,first_payment_scheduled,2026-12-22,target,,,,"TARGET: PM to release first Rs 10,000 via DBT at Varanasi to eligible women registered by 21 Dec; count/amount TBA. 11 days announcement-to-payment. Supersedes EV21 'before 25 Dec' target.",S30,target - unverified
+EV31,Punjab,SCH14,payment_tranche,2026-10-08,day,3722,7516000,3,"Official cumulative: Rs 2,602.46 cr Jul-Sep to 75.16 lakh + Rs 1,118.93 cr phase-2; 79 lakh+ registered.",S32,primary (official release)
+EV32,Punjab,SCH14,payment_tranche,2026-11-01,day,1291,3743000,3,"Abohar tranche; cumulative stated Rs 3,934.80 cr - does not reconcile with 8 Oct official total.",S34,secondary
+EV33,Punjab,SCH14,payment_tranche,2026-12-01,day,,1160000,3,Kurali: 10.50 lakh second instalment + 1.10 lakh first. CM claims 87.50 lakh registered vs 81.13 lakh departmental series (working figure).,S33,secondary
+EV34,Punjab,SCH14,consolidated_advance_payment_scheduled,2027-01-01,target,,,3,"TARGET: Jan-Mar quarter (Rs 3,000/4,500) announced for 1 Jan 2027, pre-Model-Code; monthly-vs-quarterly conflict in reporting; no written schedule.",S34,target - unverified
